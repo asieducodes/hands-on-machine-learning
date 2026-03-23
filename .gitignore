@@ -1,0 +1,12 @@
+# Ignore all data files 
+
+# ignore datasets
+#*.csv
+#*.xlsx
+
+#ignore Python cache
+__pycache__/
+*.pyc
+
+#ignore Jupyter checkpoints
+.ipynb_checkpoints/
